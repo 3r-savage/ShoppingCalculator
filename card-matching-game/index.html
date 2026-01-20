@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เกมจับคู่ไพ่</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🃏 เกมจับคู่ไพ่</h1>
+        <div class="game-info">
+            <span class="moves">ครั้งที่เปิด: <strong id="moves">0</strong></span>
+            <span class="timer">เวลา: <strong id="timer">0</strong> วินาที</span>
+        </div>
+        <div class="game-board" id="gameBoard"></div>
+        <button class="restart-btn" id="restartBtn">เริ่มเกมใหม่</button>
+    </div>
+
+    <div class="modal" id="winModal">
+        <div class="modal-content">
+            <h2>🎉 ยินดีด้วย!</h2>
+            <p>คุณจับคู่ไพ่ทั้งหมดสำเร็จ!</p>
+            <p>จำนวนครั้งที่เปิด: <strong id="finalMoves">0</strong></p>
+            <p>เวลาที่ใช้: <strong id="finalTime">0</strong> วินาที</p>
+            <button class="restart-btn" id="playAgainBtn">เล่นอีกครั้ง</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
